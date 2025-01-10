@@ -1662,8 +1662,7 @@ u8 GetFrontierBrainStatus(void)
     s32 winStreak = winStreakNoModifier + sFrontierBrainStreakAppearances[facility][3];
     s32 symbolsCount;
 
-    if (battleMode != FRONTIER_MODE_SINGLES)
-        return FRONTIER_BRAIN_NOT_READY;
+    // Removed check for singles here
 
     symbolsCount = GetPlayerSymbolCountForFacility(facility);
     switch (symbolsCount)
